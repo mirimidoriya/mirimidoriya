@@ -2,7 +2,7 @@
  
 <p align="center"
 
-$\color{#A14708}{\text{✴︎ ⠀𓏼⠀ myriil⠀ , he  , infj - t  , dutch - eng  , 17  ⠀.}}$
+$\color{#C86214}{\text{✴︎ ⠀𓏼⠀ myriil⠀ , he  , infj - t  , dutch - eng  , 17  ⠀.}}$
 
  
 <p align="center">
