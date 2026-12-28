@@ -11,4 +11,4 @@ $\color{#A14708}{\text{✴︎ ⠀𓏼⠀ myriil⠀ , he⠀ ,⠀ infj - t⠀ , du
 <p align="center"></sub>
  
  
-<img src="https://files.catbox.moe/knboxz.webp" alt="Header" width="1000">
+<img src="https://files.catbox.moe/2w84zy.webp" alt="Header" width="1000">
